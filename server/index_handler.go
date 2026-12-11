@@ -74,7 +74,7 @@ var index = `<!DOCTYPE html><html>
         </footer>
     </div>
 
-    <script src="static/index.js?v11"></script>
+    <script src="static/index.js?v12"></script>
 </body>
 </html>`
 

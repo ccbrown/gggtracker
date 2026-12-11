@@ -116,7 +116,15 @@ function loadActivity() {
                     .text(activity.forum_name)
                 ));
             } else if (type == 'poe2_post') {
-                $tr.append($('<td class="forum">').text(activity.category_name || activity.post_type));
+                var category = activity.category_name || activity.post_type;
+                if (activity.category_url) {
+                    $tr.append($('<td class="forum">').append($('<a>')
+                        .attr('href', activity.category_url)
+                        .text(category)
+                    ));
+                } else {
+                    $tr.append($('<td class="forum">').text(category));
+                }
             } else {
                 $tr.append($('<td class="forum">').append($('<a>')
                     .attr('href', 'https://www.reddit.com/r/' + subreddit)
