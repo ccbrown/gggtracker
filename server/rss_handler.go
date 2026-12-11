@@ -103,6 +103,18 @@ func RSSHandler(db Database) echo.HandlerFunc {
 					item.Description = "<a href=\"" + post.URL + "\">" + post.URL + "</a>"
 				}
 				response.Channel.Items = append(response.Channel.Items, item)
+			case *Poe2Post:
+				post := a.(*Poe2Post)
+				response.Channel.Items = append(response.Channel.Items, rssItem{
+					Title: post.Poster + " - " + post.Title,
+					Link:  post.URL,
+					GUID: rssGUID{
+						IsPermalink: false,
+						GUID:        fmt.Sprintf("poe2-post-%v", post.Id),
+					},
+					Description: post.BodyHTML,
+					PubDate:     post.Time.Format(time.RFC1123Z),
+				})
 			}
 		}
 		return c.XML(200, response)

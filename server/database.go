@@ -13,6 +13,7 @@ const (
 	ForumPostType = iota
 	RedditCommentType
 	RedditPostType
+	Poe2PostType
 )
 
 type Database interface {
@@ -40,6 +41,8 @@ func marshalActivity(a Activity) (key, value []byte, err error) {
 		k[5] = RedditCommentType
 	case *RedditPost:
 		k[5] = RedditPostType
+	case *Poe2Post:
+		k[5] = Poe2PostType
 	}
 	binary.BigEndian.PutUint32(k[6:], a.ActivityKey())
 	return k, buf.Bytes(), nil
@@ -78,6 +81,13 @@ func unmarshalActivity(key, value []byte) (Activity, error) {
 		return comment, nil
 	case RedditPostType:
 		post := &RedditPost{}
+		err := json.Unmarshal(value, post)
+		if err != nil {
+			return nil, err
+		}
+		return post, nil
+	case Poe2PostType:
+		post := &Poe2Post{}
 		err := json.Unmarshal(value, post)
 		if err != nil {
 			return nil, err

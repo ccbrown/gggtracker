@@ -41,7 +41,8 @@ function loadActivity() {
             var type = data.activity[i].type;
             var activity = data.activity[i].data;
             var subreddit = activity.subreddit || 'pathofexile';
-            var $tr = $('<tr>').addClass(type == 'forum_post' ? 'forum' : 'reddit').addClass(type.replace('/_/', '-'));
+            var rowClass = type == 'reddit_comment' || type == 'reddit_post' ? 'reddit' : (type == 'poe2_post' ? 'forum poe2' : 'forum');
+            var $tr = $('<tr>').addClass(rowClass).addClass(type.replace('/_/', '-'));
 
             var $toggleTD = $('<td class="toggle">');
             $tr.append($toggleTD);
@@ -49,7 +50,12 @@ function loadActivity() {
             if (type == 'forum_post') {
                 $tr.append($('<td class="icon">').append($('<a>')
                     .attr('href', 'https://' + activity.host + '/forum/view-thread/' + activity.thread_id + '/filter-account-type/staff')
-                    .append($('<img src="static/images/forum-thread.png" />'))
+                    .append($('<img src="static/images/poe-favicon.png" />'))
+                ));
+            } else if (type == 'poe2_post') {
+                $tr.append($('<td class="icon">').append($('<a>')
+                    .attr('href', activity.url)
+                    .append($('<img src="static/images/poe2-favicon.png" />'))
                 ));
             } else if (type == 'reddit_comment') {
                 $tr.append($('<td class="icon">').append($('<a>')
@@ -68,6 +74,11 @@ function loadActivity() {
                     .attr('href', 'https://' + activity.host + '/forum/view-post/' + activity.id)
                     .text(activity.thread_title)
                 ));
+            } else if (type == 'poe2_post') {
+                $tr.append($('<td class="title">').append($('<a>')
+                    .attr('href', activity.url)
+                    .text(activity.title)
+                ));
             } else if (type == "reddit_post") {
                 $tr.append($('<td class="title">').append($('<a>')
                     .attr('href', activity.url ? activity.url : ('https://www.reddit.com' + activity.permalink))
@@ -85,6 +96,11 @@ function loadActivity() {
                     .attr('href', 'https://' + activity.host + '/account/view-profile/' + encodeURIComponent(activity.poster) + '-' + String(activity.poster_discriminator || 0).padStart(4, '0'))
                     .text(activity.poster)
                 ));
+            } else if (type == 'poe2_post') {
+                $tr.append($('<td class="poster">').append($('<a>')
+                    .attr('href', 'https://' + activity.host + '/account/view-profile/' + encodeURIComponent(activity.poster_name || (activity.poster + '#' + String(activity.poster_discriminator || 0).padStart(4, '0'))))
+                    .text(activity.poster)
+                ));
             } else {
                 $tr.append($('<td class="poster">').append($('<a>')
                     .attr('href', 'https://www.reddit.com/user/' + encodeURIComponent(activity.author))
@@ -99,6 +115,8 @@ function loadActivity() {
                     .attr('href', 'https://' + activity.host + '/forum/view-forum/' + encodeURIComponent(activity.forum_id))
                     .text(activity.forum_name)
                 ));
+            } else if (type == 'poe2_post') {
+                $tr.append($('<td class="forum">').text(activity.category_name || activity.post_type));
             } else {
                 $tr.append($('<td class="forum">').append($('<a>')
                     .attr('href', 'https://www.reddit.com/r/' + subreddit)
@@ -110,7 +128,7 @@ function loadActivity() {
 
             if (!activity.body_html) { continue; }
 
-            $tr = $('<tr>').addClass(type == 'forum_post' ? 'forum' : 'reddit').hide();
+            $tr = $('<tr>').addClass(rowClass).hide();
             var $body = $('<td colspan="6" class="body">');
             $tr.append($body);
 
@@ -118,7 +136,7 @@ function loadActivity() {
             $body.find('a').each(function() {
                 var r = $(this).attr('href');
                 if (r && (r.indexOf(':') < 0 || r.indexOf('/') <= r.indexOf(':'))) {
-                    var root = type == 'forum_post' ? 'https://' + activity.host : 'https://www.reddit.com';
+                    var root = type == 'forum_post' ? 'https://' + activity.host : (type == 'poe2_post' ? 'https://pathofexile2.com' : 'https://www.reddit.com');
                     $(this).attr('href', root + (r[0] == '/' ? '' : '/') + r);
                 }
             });

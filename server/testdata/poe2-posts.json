@@ -1,0 +1,1069 @@
+{
+  "data": [
+    {
+      "author": {
+        "uuid": "d3d4ffea-f199-4c75-b188-ab44ba7deb13",
+        "name": "Belakay#0000",
+        "staff": true,
+        "avatar": "https://web.poecdn.com/gen/image/WzAsMSx7ImlkIjowLCJzaXplIjoiYXZhdGFyIn1d/33164b0860/Avatar.webp",
+        "customAvatar": false
+      },
+      "identityTheme": "staff",
+      "commentStatus": "open",
+      "commentCount": 36,
+      "thumbnail": "https://web.poecdn.com/public/news/2026-12-11/LaunchSoonTwitter.jpg",
+      "leadIn": null,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "id": null,
+              "level": 1,
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Path of Exile 2 Fully Releases Soon - What You Need to Know",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "The time has come! Path of Exile 2 is finally leaving Early Access and launching as a free-to-play game tomorrow! We can’t wait to share this journey with all of you. Here’s everything you need to know about the launch.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "id": null,
+              "level": 2,
+              "textAlign": "center"
+            },
+            "content": [
+              {
+                "text": "Path of Exile 2 Full Release Timing",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Path of Exile 2 fully releases on December 11th, at 11 am PST. See our global release map below: ",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": "center"
+            },
+            "content": [
+              {
+                "type": "image",
+                "attrs": {
+                  "alt": "Map",
+                  "src": "https://web.poecdn.com/public/news/2026-12-11/100_POE2_Infographic_LaunchTimes_04.png",
+                  "title": null,
+                  "width": null,
+                  "height": null
+                }
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "id": null,
+              "level": 2,
+              "textAlign": "center"
+            },
+            "content": [
+              {
+                "text": "Pre-download for Existing Players",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "The realm will go down later today at ",
+                "type": "text"
+              },
+              {
+                "type": "datetime",
+                "attrs": {
+                  "date": "2026-12-11T07:00:00.000Z",
+                  "timezone": null
+                }
+              },
+              {
+                "text": " to give everyone enough time to download the 1.0 update. In the meantime, existing players using the standalone PC client can already start pre-downloading the patch using the torrent file ",
+                "type": "text"
+              },
+              {
+                "text": "here",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "rel": "noopener noreferrer nofollow",
+                      "href": "https://web.poecdn.com/public/tmp/PoE2-1.0.0-Preload.torrent",
+                      "class": null,
+                      "title": null,
+                      "target": "_blank"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": ".",
+                "type": "text"
+              },
+              {
+                "type": "hardBreak"
+              },
+              {
+                "type": "hardBreak"
+              },
+              {
+                "text": "Please keep in mind that this method, while available earlier, makes it a larger update as it includes all the existing client content. When patching begins for Path of Exile 2 1.0 you’ll also have a few remaining files that you’ll need to update as well.",
+                "type": "text"
+              },
+              {
+                "type": "hardBreak"
+              },
+              {
+                "type": "hardBreak"
+              },
+              {
+                "text": "This torrent only includes the GGPK file, so you’ll need to copy it into your actual install folder once the patching server is up. Please note that you can’t use this GGPK file with the Steam and Epic client.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "id": null,
+              "level": 2,
+              "textAlign": "center"
+            },
+            "content": [
+              {
+                "text": "Path of Exile 2 Full Release Registration Campaign",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "The Path of Exile 2 Full Release registration campaign, where we offered exclusive microtransactions for signing up, has now ended, with the community reaching two milestones!",
+                "type": "text"
+              },
+              {
+                "type": "hardBreak"
+              },
+              {
+                "type": "hardBreak"
+              },
+              {
+                "text": "This means that everyone who signed up and confirmed their registration will receive an email containing a code for two microtransactions.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "We’ll announce when we start distributing the codes, so keep an eye on our ",
+                "type": "text"
+              },
+              {
+                "text": "X page",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "rel": "noopener noreferrer nofollow",
+                      "href": "https://x.com/pathofexile",
+                      "class": null,
+                      "title": null,
+                      "target": "_blank"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": " and your inbox. Thanks to everyone who registered! ",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "The remaining microtransactions from this campaign will be saved for future promotions, so don’t worry, you’ll get that burning pig! 🙂",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "id": null,
+              "level": 2,
+              "textAlign": "center"
+            },
+            "content": [
+              {
+                "text": "Path of Exile 2 Full Release Twitch Drops",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "To celebrate the Full Release launch, we’ll be running two weeks of Twitch Drops! By watching your favourite streamers experience the new Path of Exile 2 content, you’ll be able to earn the Caged Hatchling Back Attachment and Bell Shrine Portal Effect. ",
+                "type": "text"
+              },
+              {
+                "text": "Don't forget to link your Twitch account!",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "To support our community streamers, we’ll also be offering the Corruption Harvester Pet for purchasing or gifting 2 Twitch subscriptions of any tier. ",
+                "type": "text"
+              },
+              {
+                "text": "Click here",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "rel": "noopener noreferrer nofollow",
+                      "href": "https://web.poecdn.com/public/news/2026-12-10/FullReleaseSAS.zip",
+                      "class": null,
+                      "title": null,
+                      "target": "_blank"
+                    }
+                  },
+                  {
+                    "type": "bold"
+                  }
+                ]
+              },
+              {
+                "text": " to download stream assets for this promotion.",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "For more information you can check out ",
+                "type": "text"
+              },
+              {
+                "text": "this news post",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "rel": "noopener noreferrer nofollow",
+                      "href": "https://pathofexile2.com/community/post/995",
+                      "class": null,
+                      "title": null,
+                      "target": "_blank"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": ". ",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "id": null,
+              "level": 2,
+              "textAlign": "center"
+            },
+            "content": [
+              {
+                "text": "Leave Your Feedback",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "If you encounter a bug, have feedback, want to find or post a build guide, or just want to discuss the game, there's a dedicated space available ",
+                "type": "text"
+              },
+              {
+                "text": "on the forum",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "rel": "noopener noreferrer nofollow",
+                      "href": "https://pathofexile2.com/community",
+                      "class": null,
+                      "title": null,
+                      "target": "_blank"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": ". We'll also be posting launch updates live, so keep an eye on our forums and ",
+                "type": "text"
+              },
+              {
+                "text": "X page",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "rel": "noopener noreferrer nofollow",
+                      "href": "https://x.com/pathofexile",
+                      "class": null,
+                      "title": null,
+                      "target": "_blank"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": ".",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "If you encounter an issue and are waiting to hear back from our ",
+                "type": "text"
+              },
+              {
+                "text": "Support team",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "rel": "noopener noreferrer nofollow",
+                      "href": "https://pathofexile2.com/support",
+                      "class": null,
+                      "title": null,
+                      "target": "_blank"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": ", please be assured they'll get back to you as soon as possible. We expect the 1.0 launch to be our biggest release ever so there might be delays in their response. They're doing their best to get on top of things, but in the meantime, thank you for your patience!",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "id": null,
+              "level": 2,
+              "textAlign": "center"
+            },
+            "content": [
+              {
+                "text": "Thank You",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Path of Exile 2 is finally leaving Early Access, and this would not have been possible without you, our players. Thanks to your feedback and support, the game has evolved over these past two years into a truly next-generation ARPG, and we will continue working to make it even better.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "To all the Exiles who participated in Early Access and supported us throughout these years - thank you!",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "To everyone joining us for the launch, we hope you have a great time. We’ll see you in Wraeclast very soon!",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "type": "hardBreak"
+              }
+            ]
+          }
+        ]
+      },
+      "splash": null,
+      "id": 1425,
+      "locale": "en_US",
+      "title": "Path of Exile 2 Fully Releases Soon - What You Need to Know",
+      "type": "announcement",
+      "createTime": "2026-12-11T00:47:17+00:00",
+      "pinned": false,
+      "slug": null,
+      "votable": false,
+      "tags": [
+        {
+          "drillDownTags": [],
+          "id": "announcement",
+          "title": "News",
+          "description": "Announcements and game status updates",
+          "colour": null
+        }
+      ],
+      "relatedLanguages": [],
+      "voteCount": 0
+    },
+    {
+      "author": {
+        "uuid": "369e1ca3-6598-483e-80f9-90ac1858f9eb",
+        "name": "Natalia_GGG#0000",
+        "staff": true,
+        "avatar": "https://web.poecdn.com/gen/image/WzAsMSx7ImlkIjo1NzEsInNpemUiOiJhdmF0YXIifV0/cacb869e3d/Avatar.webp",
+        "customAvatar": false
+      },
+      "identityTheme": "staff",
+      "commentStatus": "open",
+      "commentCount": 40,
+      "thumbnail": "https://web.poecdn.com/public/news/2026-12-11/CinematicTwitter.jpg",
+      "leadIn": null,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "id": null,
+              "level": 1,
+              "textAlign": "center"
+            },
+            "content": [
+              {
+                "text": "Path of Exile 2: The Fall of Innocence - 1.0 Release Cinematic",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "The Fall of Innocence has set in motion a chain of events that will forever change the fate of Wraeclast. As darkness spreads across the land, the final chapters of an epic journey await.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Discover the conclusion to the campaign, master two new playable classes, pledge your allegiance to one of three rival factions and lay siege to castles across the Atlas. ",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "youtube",
+            "attrs": {
+              "src": "https://youtu.be/OMZWxGkBE2w",
+              "title": null,
+              "fullWidth": true,
+              "preloadPlayer": false
+            }
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "type": "hardBreak"
+              }
+            ]
+          }
+        ]
+      },
+      "splash": null,
+      "id": 1409,
+      "locale": "en_US",
+      "title": "Path of Exile 2: The Fall of Innocence - 1.0 Release Cinematic",
+      "type": "announcement",
+      "createTime": "2026-12-10T22:28:05+00:00",
+      "pinned": false,
+      "slug": null,
+      "votable": false,
+      "tags": [
+        {
+          "drillDownTags": [],
+          "id": "announcement",
+          "title": "News",
+          "description": "Announcements and game status updates",
+          "colour": null
+        }
+      ],
+      "relatedLanguages": [],
+      "voteCount": 0
+    },
+    {
+      "author": {
+        "uuid": "e3355202-dedd-46cf-8240-b0744467bdd8",
+        "name": "Apocrypha#0547",
+        "staff": false,
+        "avatar": "https://web.poecdn.com/gen/image/WzAsMSx7ImlkIjo1Mywic2l6ZSI6ImF2YXRhciJ9XQ/8c7b018b59/Avatar.webp",
+        "customAvatar": false
+      },
+      "identityTheme": "default",
+      "commentStatus": "open",
+      "commentCount": 0,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "In 0.3.0 the patch note it states",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "blockquote",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Players now gain +6 to Accuracy Rating per Level (previously +3), and each point of Dexterity now grants +6 to Accuracy Rating (previously +5).",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Sometime later, I would guess 0.5.5, the dexterity tooltip now shows +8 Accuracy Rating per point of dexterity.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Through testing putting an item on and off I can see that dexterity still provides only 6 accuracy and the tooltip is incorrect.",
+                "type": "text"
+              }
+            ]
+          }
+        ]
+      },
+      "id": 1378,
+      "locale": "en_US",
+      "title": "Accuracy per Dexterity tooltip shows wrong number",
+      "type": "text",
+      "createTime": "2026-12-10T20:12:55+00:00",
+      "pinned": false,
+      "slug": null,
+      "votable": true,
+      "tags": [
+        {
+          "drillDownTags": [],
+          "id": "feedback",
+          "title": "Feedback",
+          "description": "Bug Reports, feedback, and suggestions",
+          "colour": null
+        }
+      ],
+      "relatedLanguages": [],
+      "voteCount": 1
+    },
+    {
+      "author": {
+        "uuid": "1c1706ed-5284-4306-a178-4dccf3850727",
+        "name": "The_Gadget#2563",
+        "staff": false,
+        "avatar": "https://web.poecdn.com/gen/image/WzAsMSx7ImlkIjo5OTcsInNpemUiOiJhdmF0YXIifV0/7ae9f0d09b/Avatar.webp",
+        "customAvatar": false
+      },
+      "identityTheme": "default",
+      "commentStatus": "open",
+      "commentCount": 5,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Full credit to Alzucard. He created a google chrome extension that changes the crappy reddit style forum to a proper functional forum with working search and filters (see below).",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Link to his Github for download: ",
+                "type": "text"
+              },
+              {
+                "text": "https://github.com/Alzucard/poe2-forum-classic-layout/releases",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "rel": "noopener noreferrer nofollow",
+                      "href": "https://github.com/Alzucard/poe2-forum-classic-layout/releases",
+                      "class": null,
+                      "title": null,
+                      "target": "_blank"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Instructions: ",
+                "type": "text"
+              },
+              {
+                "text": "Install:",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ]
+              },
+              {
+                "text": " download ",
+                "type": "text"
+              },
+              {
+                "text": "poe2-forum-classic-layout-1.0.zip",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "code"
+                  }
+                ]
+              },
+              {
+                "text": ", unzip it, open ",
+                "type": "text"
+              },
+              {
+                "text": "chrome://extensions",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "code"
+                  }
+                ]
+              },
+              {
+                "text": ", enable Developer mode, click ",
+                "type": "text"
+              },
+              {
+                "text": "Load unpacked",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ]
+              },
+              {
+                "text": " and select the unzipped folder.",
+                "type": "text"
+              },
+              {
+                "type": "hardBreak"
+              },
+              {
+                "type": "hardBreak"
+              },
+              {
+                "type": "image",
+                "attrs": {
+                  "alt": null,
+                  "src": "https://i.postimg.cc/8NcPG4y4/image.png",
+                  "title": null,
+                  "width": null,
+                  "height": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "id": 1110,
+      "locale": "en_US",
+      "title": "GGG this is how the new forum should look",
+      "type": "text",
+      "createTime": "2026-12-09T13:22:29+00:00",
+      "pinned": false,
+      "slug": null,
+      "votable": true,
+      "tags": [
+        {
+          "drillDownTags": [],
+          "id": "feedback",
+          "title": "Feedback",
+          "description": "Bug Reports, feedback, and suggestions",
+          "colour": null
+        }
+      ],
+      "relatedLanguages": [],
+      "voteCount": 0
+    },
+    {
+      "author": {
+        "uuid": "f9461043-02bf-417e-aa71-45c919d28225",
+        "name": "Firmus_Fide#9308",
+        "staff": false,
+        "avatar": "https://web.poecdn.com/gen/image/WzAsMSx7ImlkIjowLCJzaXplIjoiYXZhdGFyIn1d/33164b0860/Avatar.webp",
+        "customAvatar": false
+      },
+      "identityTheme": "default",
+      "commentStatus": "open",
+      "commentCount": 1,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "spoiler",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "No",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            }
+          }
+        ]
+      },
+      "id": 602,
+      "locale": "en_US",
+      "title": "1.0",
+      "type": "text",
+      "createTime": "2026-12-07T23:31:49+00:00",
+      "pinned": false,
+      "slug": null,
+      "votable": true,
+      "tags": [
+        {
+          "drillDownTags": [],
+          "id": "community",
+          "title": "Community",
+          "description": "Guilds, streaming, and showcases",
+          "colour": null
+        }
+      ],
+      "relatedLanguages": [],
+      "voteCount": 0
+    },
+    {
+      "author": {
+        "name": "Community Team",
+        "staff": true,
+        "avatar": "https://web.poecdn.com/protected/image/forum/ggg.jpg?key=6Ihmo1855QkLJ2v3EsZK2g",
+        "customAvatar": false
+      },
+      "identityTheme": "community",
+      "commentStatus": "open",
+      "commentCount": 239,
+      "thumbnail": "https://web.poecdn.com/public/news/2026-12-07/NewForumThumb.jpg",
+      "leadIn": "We did a thing! As you may have noticed, our news and forums have been completely revamped!",
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "id": null,
+              "level": 1,
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Path of Exile 2: A Fresh Look for News and Forum",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "We did a thing! As you may have noticed, our news and forums have been completely revamped!",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Ahead of the Full Release of Path of Exile 2 on December 11th PST, we've given those sections a fresh revamp, and a much wider layout. ",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "You’ll also be able to see the changes on your mobile too! ",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Take some time to explore the forum and news, and let us know what you think. If you encounter any issues along the way, please let us know in the comments below.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "We hope you enjoy the new changes!",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "type": "hardBreak"
+              }
+            ]
+          }
+        ]
+      },
+      "splash": null,
+      "id": 115,
+      "locale": "en_US",
+      "title": "Path of Exile 2: A Fresh Look for News and Forum",
+      "type": "announcement",
+      "createTime": "2026-12-07T01:09:37+00:00",
+      "pinned": false,
+      "slug": null,
+      "votable": false,
+      "tags": [
+        {
+          "drillDownTags": [],
+          "id": "announcement",
+          "title": "News",
+          "description": "Announcements and game status updates",
+          "colour": null
+        }
+      ],
+      "relatedLanguages": [],
+      "voteCount": 0
+    }
+  ],
+  "meta": {
+    "pagination": {
+      "count": 100,
+      "total": 933,
+      "currentPage": 1,
+      "perPage": 100,
+      "totalPages": 10
+    }
+  }
+}

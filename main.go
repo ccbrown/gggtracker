@@ -21,6 +21,7 @@ func main() {
 	pflag.String("dynamodb-table", "", "if given, DynamoDB will be used instead of a database file")
 	pflag.String("forumsession", "", "the POESESSID cookie for a forum session")
 	pflag.String("reddit-auth", "", "the APPLICATION:SECRET to use as Reddit auth")
+	pflag.Bool("poe2", false, "index staff posts from the Path of Exile 2 community forum")
 	viper.BindPFlags(pflag.CommandLine)
 	pflag.Parse()
 
@@ -64,6 +65,16 @@ func main() {
 			log.Fatal(err)
 		}
 		defer forumIndexer.Close()
+	}
+
+	if viper.GetBool("poe2") {
+		poe2Indexer, err := server.NewPoe2Indexer(server.Poe2IndexerConfiguration{
+			Database: db,
+		})
+		if err != nil {
+			log.Fatal(err)
+		}
+		defer poe2Indexer.Close()
 	}
 
 	e := server.New(db, viper.GetString("ga"))
