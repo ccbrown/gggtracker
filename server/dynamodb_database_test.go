@@ -3,7 +3,7 @@ package server
 import (
 	"context"
 	"crypto/rand"
-	"encoding/base64"
+	"encoding/hex"
 	"os"
 	"testing"
 
@@ -34,7 +34,8 @@ func newDynamoDBTestClient() (*dynamodb.Client, error) {
 	if _, err := rand.Read(credentialsBuf); err != nil {
 		return nil, err
 	}
-	credentials := base64.RawURLEncoding.EncodeToString(credentialsBuf)
+	// XXX: DynamoDB Local rejects access keys that aren't alphanumeric.
+	credentials := hex.EncodeToString(credentialsBuf)
 	config.Credentials = aws.NewStaticCredentialsProvider(credentials, credentials, "")
 	config.Retryer = aws.DefaultRetryer{
 		NumMaxRetries: 0,

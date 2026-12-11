@@ -20,8 +20,13 @@ func ActivityHandler(db Database) echo.HandlerFunc {
 		var filter func(Activity) bool
 		if c.QueryParams().Has("nohelp") && c.QueryParam("nohelp") != "false" {
 			filter = func(a Activity) bool {
-				fp, ok := a.(*ForumPost)
-				return !(ok && IsHelpForumId(fp.ForumId))
+				switch a := a.(type) {
+				case *ForumPost:
+					return !IsHelpForumId(a.ForumId)
+				case *Poe2Post:
+					return !IsPoe2HelpCategory(a.CategoryId)
+				}
+				return true
 			}
 		}
 		activity, next, err := db.Activity(locale, c.QueryParam("next"), 50, filter)
@@ -40,6 +45,8 @@ func ActivityHandler(db Database) echo.HandlerFunc {
 				t = "reddit_comment"
 			case *RedditPost:
 				t = "reddit_post"
+			case *Poe2Post:
+				t = "poe2_post"
 			}
 			response.Activity = append(response.Activity, &jsonResponseActivity{
 				Type: t,

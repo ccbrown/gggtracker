@@ -19,6 +19,9 @@ type Locale struct {
 	ParseTime     func(s string, tz *time.Location) (time.Time, error)
 	HelpForumId   int
 
+	// Poe2Locale is the locale of the corresponding Path of Exile 2 community forum.
+	Poe2Locale string
+
 	forumIds atomic.Value
 }
 
@@ -37,6 +40,8 @@ func (l *Locale) ActivityFilter(a Activity) bool {
 		return l.IncludeReddit
 	case *RedditPost:
 		return l.IncludeReddit
+	case *Poe2Post:
+		return l.Poe2Locale != "" && a.Locale == l.Poe2Locale
 	}
 	return false
 }
@@ -97,6 +102,7 @@ var Locales = []*Locale{
 		IncludeReddit: true,
 		Image:         "static/images/locales/gb.png",
 		HelpForumId:   584,
+		Poe2Locale:    "en_US",
 	},
 	{
 		Subdomain: "br",
@@ -111,6 +117,7 @@ var Locales = []*Locale{
 			"Show Help Forum": "Mostrar Fórum de Ajuda",
 		},
 		HelpForumId: 774,
+		Poe2Locale:  "pt_BR",
 	},
 	{
 		Subdomain: "ru",
@@ -125,6 +132,7 @@ var Locales = []*Locale{
 			"Show Help Forum": "Показать Форум Помощи",
 		},
 		HelpForumId: 1281,
+		Poe2Locale:  "ru_RU",
 	},
 	{
 		Subdomain: "th",
@@ -139,6 +147,7 @@ var Locales = []*Locale{
 			"Show Help Forum": "แสดงฟอรั่มช่วยเหลือ",
 		},
 		HelpForumId: 1011,
+		Poe2Locale:  "th_TH",
 	},
 	{
 		Subdomain: "de",
@@ -153,6 +162,7 @@ var Locales = []*Locale{
 			"Show Help Forum": "Hilfeforum anzeigen",
 		},
 		HelpForumId: 1123,
+		Poe2Locale:  "de_DE",
 	},
 	{
 		Subdomain: "fr",
@@ -167,6 +177,7 @@ var Locales = []*Locale{
 			"Show Help Forum": "Afficher le forum d'aide",
 		},
 		HelpForumId: 1051,
+		Poe2Locale:  "fr_FR",
 	},
 	{
 		Subdomain: "es",
@@ -181,6 +192,7 @@ var Locales = []*Locale{
 			"Show Help Forum": "Mostrar el foro de ayuda",
 		},
 		HelpForumId: 1193,
+		Poe2Locale:  "es_ES",
 	},
 	{
 		Subdomain: "jp",
@@ -192,6 +204,7 @@ var Locales = []*Locale{
 			"Time":     "日時",
 			"Forum":    "フォーラム",
 		},
+		Poe2Locale: "ja_JP",
 	},
 }
 
