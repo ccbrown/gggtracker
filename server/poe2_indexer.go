@@ -16,9 +16,9 @@ import (
 
 const (
 	poe2CommunityAPIURL  = "https://pathofexile2.com/internal-api/community"
-	poe2PostsPageSize    = 100
+	poe2PostsPageSize    = 40
 	poe2MaxPagesPerIndex = 50
-	poe2PageOverlap      = 20
+	poe2PageOverlap      = 10
 	poe2RequestInterval  = time.Second
 	poe2CycleInterval    = time.Minute
 	poe2MaxResponseBytes = 64 << 20

@@ -437,19 +437,19 @@ func TestPoe2Indexer_Index(t *testing.T) {
 
 	t.Run("StopsAtPageCutoff", func(t *testing.T) {
 		api := newTestPoe2API(1000, newest, time.Hour)
-		// The page containing the post from 150 hours ago is the last one requested, but only posts
-		// newer than the cutoff are added.
-		cutoff := newest.Add(-160 * time.Hour)
-		db, _, done, err := testPoe2Index(t, api, cutoff, newest.Add(-150*time.Hour))
+		// The second page, which contains the post at the page cutoff, is the last one requested, but
+		// only posts newer than the cutoff are added.
+		cutoff := newest.Add(-time.Duration(poe2PostsPageSize+5) * time.Hour)
+		db, _, done, err := testPoe2Index(t, api, cutoff, newest.Add(-time.Duration(poe2PostsPageSize+1)*time.Hour))
 		require.NoError(t, err)
 		assert.True(t, done)
 		assert.Equal(t, []string{"0", nextPage}, api.Offsets())
 		assert.Equal(t, api.StaffIds(cutoff), db.Poe2PostIds(t))
-		assert.Len(t, db.Poe2PostIds(t), 81)
+		assert.Len(t, db.Poe2PostIds(t), (poe2PostsPageSize+5)/2+1)
 	})
 
 	t.Run("StopsAtShortPage", func(t *testing.T) {
-		api := newTestPoe2API(150, newest, time.Hour)
+		api := newTestPoe2API(poe2PostsPageSize*3/2, newest, time.Hour)
 		db, _, done, err := testPoe2Index(t, api, window, window)
 		require.NoError(t, err)
 		assert.True(t, done)
@@ -485,7 +485,7 @@ func TestPoe2Indexer_Index(t *testing.T) {
 		db, _, done, err := testPoe2Index(t, api, window, window)
 		assert.Error(t, err)
 		assert.False(t, done)
-		assert.Len(t, db.Poe2PostIds(t), 50)
+		assert.Len(t, db.Poe2PostIds(t), poe2PostsPageSize/2)
 	})
 
 	t.Run("StopsAtPageLimit", func(t *testing.T) {
@@ -504,10 +504,10 @@ func TestPoe2Indexer_Index(t *testing.T) {
 		// A staff post pinned to the top, older than the page cutoff but within the window.
 		api.posts = append([]testPoe2APIPost{{Id: 2000, Time: newest.Add(-200 * time.Hour), Pinned: true}}, api.posts...)
 		cutoff := newest.Add(-250 * time.Hour)
-		db, _, done, err := testPoe2Index(t, api, cutoff, newest.Add(-150*time.Hour))
+		db, _, done, err := testPoe2Index(t, api, cutoff, newest.Add(-time.Duration(poe2PostsPageSize+1)*time.Hour))
 		require.NoError(t, err)
 		assert.True(t, done)
-		assert.Equal(t, []string{"0", strconv.Itoa(poe2PostsPageSize - poe2PageOverlap)}, api.Offsets())
+		assert.Equal(t, []string{"0", nextPage}, api.Offsets())
 		assert.Contains(t, db.Poe2Posts(t), 2000)
 	})
 
@@ -562,7 +562,7 @@ func TestPoe2Indexer_Index(t *testing.T) {
 		assert.Error(t, err)
 		assert.False(t, done)
 		assert.Equal(t, []string{"0", nextPage}, api.Offsets())
-		assert.Len(t, db.Poe2PostIds(t), 50)
+		assert.Len(t, db.Poe2PostIds(t), poe2PostsPageSize/2)
 	})
 
 	t.Run("MalformedResponse", func(t *testing.T) {
@@ -615,7 +615,7 @@ func TestPoe2Indexer_Index(t *testing.T) {
 		db, _, done, err := testPoe2Index(t, api, window, window)
 		assert.Equal(t, errPoe2PostsShifted, err)
 		assert.False(t, done)
-		assert.Len(t, db.Poe2PostIds(t), 50)
+		assert.Len(t, db.Poe2PostIds(t), poe2PostsPageSize/2)
 	})
 
 	t.Run("Insertions", func(t *testing.T) {
