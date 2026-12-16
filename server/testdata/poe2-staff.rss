@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/">
+  <channel>
+    <title>Path of Exile 2 - GGG Tracker</title>
+    <description>Path of Exile 2 - GGG Tracker</description>
+    <image>
+      <url>https://web.poecdn.com/protected/image/poe2/logos/base-logo.webp?key=hUUlhiWFX0YPYC-dq5_6cQ</url>
+      <title>Path of Exile 2</title>
+      <link>https://pathofexile2.com</link>
+    </image>
+    <pubDate>Wed, 16 Dec 2026 03:07:27 +0000</pubDate>
+    <generator>Laminas_Feed_Writer 2 (https://getlaminas.org)</generator>
+    <link>https://pathofexile2.com/community</link>
+    <atom:link rel="self" type="application/rss+xml" href="https://pathofexile2.com/community/staff.rss"/>
+    <item>
+      <title>Alexander_GGG#0000 - 1.0.0b Hotfix 3</title>
+      <description><![CDATA[1.0.0b Hotfix 3
+
+Fixed a rare bug where the Burning Monolith could fail to complete on the Atlas.
+
+]]></description>
+      <pubDate>Tue, 15 Dec 2026 22:27:02 +0000</pubDate>
+      <link>https://pathofexile2.com/community/post/10735</link>
+      <guid>https://pathofexile2.com/community/post/10735</guid>
+      <author>Alexander_GGG#0000</author>
+      <category domain="https://pathofexile2.com/community/patch-notes"><![CDATA[Patch Notes]]></category>
+      <dc:creator>Alexander_GGG#0000</dc:creator>
+      <slash:comments>49</slash:comments>
+    </item>
+    <item>
+      <title>Adam_GGG#0000 - 1.0.0b Hotfix 2</title>
+      <description><![CDATA[1.0.0b Hotfix 2
+
+The Vampiric property on Conquerors Troops now only activates if the Troops are in the player&#039;s army.
+
+Fixed a bug where some passive skills would not function or could become unallocated when assigned to weapon set III.
+
+Fixed a bug where The Trialmaster could fail to properly stop time.
+
+Fixed a bug where the markers created by the Arbiter of Divinity&#039;s storm blink skill could incorrectly persist.
+
+Fixed a bug where Arbiter of Divinity and Arbiter of Ash were not granting Atlas Passive Skill Points for every kill.
+
+Fixed a common client crash.
+
+Fixed a client crash that could occur with Skitterbots.
+
+Fixed a client crash that could occur while using Holyflame Link, granted from &quot;The Hallowed Monarch&quot; Unique Helmet.
+
+Fixed a client crash on macOS that occurred when receiving a chat message containing a linked item.
+
+You will need to restart your client to receive the client changes in this hotfix.]]></description>
+      <pubDate>Tue, 15 Dec 2026 07:20:37 +0000</pubDate>
+      <link>https://pathofexile2.com/community/post/9380</link>
+      <guid>https://pathofexile2.com/community/post/9380</guid>
+      <author>Adam_GGG#0000</author>
+      <category domain="https://pathofexile2.com/community/patch-notes"><![CDATA[Patch Notes]]></category>
+      <dc:creator>Adam_GGG#0000</dc:creator>
+      <slash:comments>144</slash:comments>
+    </item>
+    <item>
+      <title>Kelly_GGG#0000 - General Filing a Ticket Guide - Support</title>
+      <description><![CDATA[This is a pinned post for general Support questions. Whether you&#039;re experiencing issues, have questions about your account or need assistance with purchases, our Support Team is here to help.
+
+If you&#039;ve encountered a bug or would like to share your feedback, please do so in our dedicated 
+
+Bug Reports and Feedback forum
+
+. Otherwise, you can file a ticket per the following below or at 
+
+https://pathofexile2.com/support
+
+.  
+
+]]></description>
+      <pubDate>Tue, 15 Dec 2026 01:35:49 +0000</pubDate>
+      <link>https://pathofexile2.com/community/post/8974</link>
+      <guid>https://pathofexile2.com/community/post/8974</guid>
+      <author>Kelly_GGG#0000</author>
+      <category domain="https://pathofexile2.com/community/support"><![CDATA[Support]]></category>
+      <dc:creator>Kelly_GGG#0000</dc:creator>
+      <slash:comments>0</slash:comments>
+    </item>
+  </channel>
+</rss>
